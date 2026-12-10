@@ -52,12 +52,7 @@ npx serve .
 
 ## Deploy na Vercel
 
-O projeto é um site estático, então não precisa de configuração:
-
-1. Envie os arquivos para um repositório no GitHub.
-2. Na Vercel, clique em **Add New → Project** e importe o repositório.
-3. Deixe **Framework Preset** como **Other**, sem comando de build.
-4. Clique em **Deploy**.
+O projeto está publicado em: https://controle-de-estudos-xi.vercel.app/
 
 ## Estrutura
 
